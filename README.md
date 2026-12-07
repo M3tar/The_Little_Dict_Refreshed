@@ -9,7 +9,9 @@
 
 The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文释义分区显示，保留原词典的释义和词频数据。
 
-[**下载 v0.4.0 完整词典包**](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/download/v0.4.0/TLD_Refreshed_v0.4.0.zip) · [安装说明](#安装)
+<p align="center">
+  <a href="https://github.com/M3tar/The_Little_Dict_Refreshed/releases/download/v0.4.0/TLD_Refreshed_v0.4.0.zip"><strong>下载 v0.4.0 完整词典包</strong></a> · <a href="#安装">安装说明</a>
+</p>
 
 ## 实机效果
 
@@ -72,25 +74,18 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 
 ## 安装
 
-请从 [v0.4.0 Release](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/tag/v0.4.0) 的 Assets 下载 `TLD_Refreshed_v0.4.0.zip` 并完整解压。解压目录内的五个文件为 `TLD.mdx`（词典正文）、`TLD.png`（图标）、`config.ini`（配置）、`fy.js`（脚本）和 `p.css`（样式）。
-
-在欧路词典配置「外部引用词库路径」时，请选择这个解压目录。 [欧路扩充词库说明](https://docs.eudic.net/1/shi-yong-zhi-yin/tian-jia-kuo-chong-ci-ku)
-
-**安装词库后，请清理欧路词典的缓存，再重新打开应用查词。** 旧缓存可能让页面继续显示旧样式或旧设置。
-
-请勿下载 GitHub 自动生成的 `Source code (zip)`，其中没有词典正文。
-
-### 为什么仓库中没有 TLD.mdx？
-
-`TLD.mdx` 体积较大，不适合加入 Git 历史。稳定版本通过 GitHub Release 提供包含词典正文和配套界面文件的完整安装包。
+1. **下载完整词典包**。在 [v0.4.0 发布页](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/tag/v0.4.0) 的 Assets 中选择 `TLD_Refreshed_v0.4.0.zip`（约 181 MB）。GitHub 自动生成的 `Source code (zip)` 不含词典正文，无法直接安装。
+2. **完整解压**。确认 `TLD.mdx`、`TLD.png`、`config.ini`、`fy.js` 和 `p.css` 五个文件在同一文件夹中。升级时请使用新版的整套文件。
+3. **导入欧路词典**。按[欧路扩充词库说明](https://docs.eudic.net/1/shi-yong-zhi-yin/tian-jia-kuo-chong-ci-ku)操作。如果使用「外部引用词库路径」，请选择上一步的文件夹。
+4. **确认版本**。清理欧路词典缓存，重新打开应用，查询 `beauty`。点击「The Little Dict · Refreshed」右侧的三滑杆按钮，查看设置面板右下角是否显示 `M3tar　v0.4.0`。
 
 ## 词条与词频
 
-- **单词词频（Word Frequency）** 按 iWeb、COCA、Spoken 排列，分词性列出排名（RANK）和频次（FREQ）。
+- **单词词频（Word Frequency）** 依次列出 iWeb、COCA 和 Spoken 的排名（RANK）与频次（FREQ）。iWeb 和 COCA 按词性分行，Spoken 单独显示。
 - **短语词频（Phrase Frequency）** 单独显示 RANK、freq.、dict.、cmpt. 和 spoken。例如，查 `go on` 时，短语和相邻的单词 `goon` 各有一张词频卡片。
 - **释义与标签** 中文释义上方显示各义项的占比。考试标签和柯林斯星级可以分别开关，空间不足时星级圆点会整组换行。
 
-点击词典标题右侧的**三滑杆按钮**即可调整显示，设置即时生效，自动保存。浮层右下角可查看版本号。
+点击词典标题右侧的**三滑杆按钮**即可调整显示。面板只列出当前查询中有数据的选项。设置即时生效，自动保存。如果底部提示「本次会话生效」，重新打开欧路后可能需要再次设置。
 
 - **偶尔看词频**　卡片默认折叠，点击卡片标题即可展开或收起，只影响本次查询。
 - **每次都看词频**　打开「默认展开词频」，单词和短语共用这一偏好。
@@ -100,9 +95,9 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 
 ## 显示配置
 
-`config.ini` 提供首次导入时的默认显示设置。已保存的页面偏好优先。
+日常调整用词条里的设置面板即可。要修改首次导入时的默认值，请编辑 [`config.ini`](./config.ini) 后重新导入词典。已在面板中保存的偏好优先。
 
-在 v0.4.0 中，首次切换「默认展开词频」之前，单词和短语分别沿用下表中的 `freq_expand` 和 `phrase_freq_expand`。两类卡片同时出现且配置不同时，滑块居中。切换后已保存的偏好优先，`freq_expand = 2` 仍然生效。
+单词和短语最初分别按 `freq_expand` 和 `phrase_freq_expand` 决定是否展开。如果同一页的两类卡片一类默认展开、另一类默认折叠，开关会显示在中间。手动切换「默认展开词频」后，两类卡片共用这一设置。`freq_expand = 2` 始终隐藏单词词频。
 
 升级时，考试标签和柯林斯星级先继承旧版合并开关的已保存状态，之后分别保存。旧版 `config.ini` 缺少 `collins_stars` 时，星级的首次使用默认值沿用 `exam`。
 
@@ -118,9 +113,7 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 | `collins_stars` | `1` | 显示柯林斯星级 |
 | `ex_ratio` | `1` | 显示卡片下方的释义占比胶囊 |
 | `definition` | `1` | 显示按词性分组的中文释义 |
-| `dark_mode` | `0` | 跟随宿主；`1` 浅色，`2` 深色 |
-
-完整说明见 [`config.ini`](./config.ini)。
+| `dark_mode` | `0` | 跟随欧路词典，`1` 浅色，`2` 深色 |
 
 ## 常见问题
 
@@ -144,17 +137,17 @@ fy.js         DOM 解析、重组与交互
 p.css         布局、主题与响应式样式
 ```
 
-`TLD.mdx` 和完整发布包体积较大，不作为普通 Git 文件提交。完整词典包通过 GitHub Releases 分发。
+由于 `TLD.mdx` 体积较大，仓库只保存配套代码、配置和图片。包含词典正文的完整安装包在 [GitHub Releases](https://github.com/M3tar/The_Little_Dict_Refreshed/releases) 中提供。
 
 ## 验证状态
 
-支持 Android、iOS（iPhone）、macOS 和 Windows 版欧路词典。均已**通过 v0.4.0 实机测试。** Chromium 50 组回归测试均通过。
+Android、iOS（iPhone）、macOS 和 Windows 版欧路词典均已**通过 v0.4.0 实机测试**。Chromium 50 组回归测试均通过。
 
 测试覆盖 320、360、375、390、430、720 CSS px 和浅深色模式。词频展开、混合缓存、设置浮层和按钮专项均通过。
 
 ## 路线图
 
-**v0.4.0 · 默认展开词频与手机按钮间距**
+**v0.4.0 · 默认展开词频与手机端设置优化**
 
 新增单词与短语共用的「默认展开词频」。手机端拉开设置按钮与折叠箭头的距离，打开设置时用圆形底色标示按钮。浮层底部增加署名与版本号。
 
@@ -166,11 +159,11 @@ p.css         布局、主题与响应式样式
 
 兼容 macOS 欧路桌面端的标题结构，使页面显示设置在移动端与桌面端均可正常使用。
 
-**0.2.0 · 可配置查询版**
+**v0.2.0 · 可配置查询版**
 
-在 0.1.0 的稳定查询基础上，加入五项独立显示开关、内容感知设置项、自动保存与浮层交互。
+在 v0.1.0 的稳定查询基础上，加入五项独立显示开关、内容感知设置项、自动保存与浮层交互。
 
-**0.1.0 · 稳定查询版**
+**v0.1.0 · 稳定查询版**
 
 完成单词、短语、三来源词频、相邻同形词、释义占比胶囊及响应式深色模式的稳定显示。
 
