@@ -1,39 +1,43 @@
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="The Little Dict Refreshed v0.3.0，展示欧路词典的词频卡片、考试标签和柯林斯星级独立开关">
+  <img src="./assets/readme/hero.png" width="100%" alt="The Little Dict · Refreshed v0.4.0，Windows 版欧路的 beauty 词条和 Android 版的默认展开词频设置">
 </p>
 
 <p align="center">
-  <strong>v0.3.0 · 标签和星级拆分与查词修复</strong><br>
-  面向欧路词典移动端与桌面端的稳定查询与显示控制
+  <strong>v0.4.0 · The Little Dict · Refreshed</strong><br>
+  适用于 Android、iOS（iPhone）、macOS 和 Windows 版欧路词典
 </p>
 
-The Little Dict · Refreshed 在保留词典正文与原始词频数据的基础上，重新整理单词、短语、词频来源与中文释义。iWeb、COCA、Spoken、Phrase Frequency、考试标签和柯林斯星级均可独立开关，设置自动保存。
+The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文释义分区显示，保留原词典的释义和词频数据。
+
+[**下载 v0.4.0 完整词典包**](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/download/v0.4.0/TLD_Refreshed_v0.4.0.zip) · [安装说明](#安装)
 
 ## 实机效果
 
-封面、改造对比中的 Refreshed 界面、macOS 和移动端设置与单词查询使用 v0.3.0 实机截图。短语示例来自 v0.2.x。
-
-### 改造前后
+### Android · 改造前后
 
 <p align="center">
-  <a href="./assets/readme/screenshots/comparison/mobile-before-after.jpg"><img src="./assets/readme/screenshots/comparison/mobile-before-after.jpg" width="100%" alt="手机实机对比，左侧是原版 arise 词条，中间是 Refreshed v0.3.0 的 hamburger 词频卡片，右侧是考试标签与柯林斯星级独立开关"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/mobile-before-after.webp"><img src="./assets/readme/screenshots/v0.4.0/mobile-before-after.webp" width="100%" align="top" alt="左侧为原版 arise，中间为 v0.4.0 的 hamburger 词频卡片，右侧为同一词条的显示设置"></a>
 </p>
 
-<p align="center"><sub>从左到右：原版词条、v0.3.0 词频卡片、v0.3.0 显示设置（点击图片查看大图）</sub></p>
+<p align="center"><sub>从左到右依次为原版词条、新版词频卡片和显示设置。点击图片可查看原图。</sub></p>
 
-### macOS 桌面端
+### Windows · 查词与设置
 
 <p align="center">
-  <a href="./assets/readme/screenshots/v0.3.0/macos-settings.png"><img src="./assets/readme/screenshots/v0.3.0/macos-settings.png" width="100%" alt="macOS 欧路词典中，箭头指向词条右侧的显示设置按钮，浮层中有考试标签和柯林斯星级两个开关"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/windows-beauty.webp"><img src="./assets/readme/screenshots/v0.4.0/windows-beauty.webp" width="48%" align="top" alt="Windows 欧路中的 beauty 词条，展示三来源词频和释义占比"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/windows-wake.webp"><img src="./assets/readme/screenshots/v0.4.0/windows-wake.webp" width="48%" align="top" alt="Windows 欧路中的 wake 词条，红色箭头指向设置按钮，浮层中已开启默认展开词频"></a>
 </p>
 
-<p align="center"><sub>点击词条右侧的滑杆按钮打开显示设置。点击图片可查看大图。</sub></p>
+左图展示 `beauty` 的三种词频来源。右图的 `wake` 只有 iWeb 和 COCA 数据，因此设置中省略了 Spoken。
 
-#### macOS 深色设置和词频卡片
+### macOS · 浅色与深色
 
 <p align="center">
-  <a href="./assets/readme/screenshots/v0.3.0/macos-settings-dark.png"><img src="./assets/readme/screenshots/v0.3.0/macos-settings-dark.png" width="100%" alt="macOS 欧路词典深色模式下，ambitious 的设置浮层分别显示考试标签和柯林斯星级开关"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/macos-tough.webp"><img src="./assets/readme/screenshots/v0.4.0/macos-tough.webp" width="48%" align="top" alt="macOS 浅色模式下 tough 的多词性词频和设置浮层"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/macos-ambitious-dark.webp"><img src="./assets/readme/screenshots/v0.4.0/macos-ambitious-dark.webp" width="48%" align="top" alt="macOS 深色模式下 ambitious 的设置浮层，已开启默认展开词频"></a>
 </p>
+
+红色箭头指向设置按钮。点击词典标题可以单独收起或展开整本词典。
 
 <p align="center">
   <a href="./assets/readme/screenshots/v0.3.0/macos-tough.png"><img src="./assets/readme/screenshots/v0.3.0/macos-tough.png" width="48%" align="top" alt="macOS 浅色模式下 tough 的三来源词频与多词性数据"></a>
@@ -41,15 +45,6 @@ The Little Dict · Refreshed 在保留词典正文与原始词频数据的基础
 </p>
 
 <p align="center"><sub>左：tough 多词性词频　·　右：ambitious 深色词频卡片（点击图片查看大图）</sub></p>
-
-### 移动端页面显示设置
-
-<p align="center">
-  <a href="./assets/readme/screenshots/v0.3.0/settings-light.jpg"><img src="./assets/readme/screenshots/v0.3.0/settings-light.jpg" width="48%" align="top" alt="浅色模式下，考试标签和柯林斯星级分别显示为两个开关"></a>
-  <a href="./assets/readme/screenshots/v0.3.0/settings-dark.jpg"><img src="./assets/readme/screenshots/v0.3.0/settings-dark.jpg" width="48%" align="top" alt="深色模式下，考试标签和柯林斯星级分别显示为两个开关"></a>
-</p>
-
-<p align="center"><sub>左：浅色模式　·　右：深色模式（点击图片查看大图）</sub></p>
 
 ### 移动端单词查询
 
@@ -75,22 +70,9 @@ The Little Dict · Refreshed 在保留词典正文与原始词频数据的基础
 
 <p align="center"><sub>左：浅色模式　·　右：深色模式（点击图片查看原尺寸）</sub></p>
 
-## v0.3.0 包含什么
-
-- 单词词频统一为 `iWeb → COCA → Spoken` 三来源卡片；
-- 短语保留 `RANK`、`freq.`、`dict.`、`cmpt.` 与 `spoken` 数据；
-- Phrase Frequency 与相邻同形词的 Word Frequency 分开呈现；
-- 隐藏卡片内的词性占比条，保留卡片下方的释义占比胶囊；
-- 可独立控制 iWeb、COCA、Spoken、Phrase Frequency、考试标签和柯林斯星级；
-- 当前查询没有对应内容时自动省略设置项，修改后立即生效并自动保存；
-- 设置浮层保持在视口内，点击页面其他位置即可关闭；
-- 修复点击词典标题和音标时的误跳词，以及查词时词头位置和字号跳动。点击标题可展开或折叠词典；
-- 窄屏空间不足时，柯林斯星级圆点整组换行；
-- 适配 320–720 CSS px、浅色模式与深色模式。
-
 ## 安装
 
-请从 [v0.3.0 Release](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/tag/v0.3.0) 的 Assets 下载 `TLD_Refreshed_v0.3.0.zip` 并完整解压。解压目录内的五个文件为 `TLD.mdx`（词典正文）、`TLD.png`（图标）、`config.ini`（配置）、`fy.js`（脚本）和 `p.css`（样式）。
+请从 [v0.4.0 Release](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/tag/v0.4.0) 的 Assets 下载 `TLD_Refreshed_v0.4.0.zip` 并完整解压。解压目录内的五个文件为 `TLD.mdx`（词典正文）、`TLD.png`（图标）、`config.ini`（配置）、`fy.js`（脚本）和 `p.css`（样式）。
 
 在欧路词典配置「外部引用词库路径」时，请选择这个解压目录。 [欧路扩充词库说明](https://docs.eudic.net/1/shi-yong-zhi-yin/tian-jia-kuo-chong-ci-ku)
 
@@ -102,16 +84,32 @@ The Little Dict · Refreshed 在保留词典正文与原始词频数据的基础
 
 `TLD.mdx` 体积较大，不适合加入 Git 历史。稳定版本通过 GitHub Release 提供包含词典正文和配套界面文件的完整安装包。
 
+## 词条与词频
+
+- **单词词频（Word Frequency）** 按 iWeb、COCA、Spoken 排列，分词性列出排名（RANK）和频次（FREQ）。
+- **短语词频（Phrase Frequency）** 单独显示 RANK、freq.、dict.、cmpt. 和 spoken。例如，查 `go on` 时，短语和相邻的单词 `goon` 各有一张词频卡片。
+- **释义与标签** 中文释义上方显示各义项的占比。考试标签和柯林斯星级可以分别开关，空间不足时星级圆点会整组换行。
+
+点击词典标题右侧的**三滑杆按钮**即可调整显示，设置即时生效，自动保存。浮层右下角可查看版本号。
+
+- **偶尔看词频**　卡片默认折叠，点击卡片标题即可展开或收起，只影响本次查询。
+- **每次都看词频**　打开「默认展开词频」，单词和短语共用这一偏好。
+- **只看部分来源**　可分别开关 iWeb、COCA 和 Spoken，短语由 Phrase Frequency 单独控制。重新开启某一项时，对应卡片会展开一次，不改变后续查词的展开偏好。
+
+关闭全部单词词频来源后，单词词频卡片会隐藏。当前没有可显示的词频卡片时，「默认展开词频」也会暂时隐藏，已保存的偏好仍然有效。
+
 ## 显示配置
 
 `config.ini` 提供首次导入时的默认显示设置。已保存的页面偏好优先。
+
+在 v0.4.0 中，首次切换「默认展开词频」之前，单词和短语分别沿用下表中的 `freq_expand` 和 `phrase_freq_expand`。两类卡片同时出现且配置不同时，滑块居中。切换后已保存的偏好优先，`freq_expand = 2` 仍然生效。
 
 升级时，考试标签和柯林斯星级先继承旧版合并开关的已保存状态，之后分别保存。旧版 `config.ini` 缺少 `collins_stars` 时，星级的首次使用默认值沿用 `exam`。
 
 | 配置项 | 默认值 | 作用 |
 | --- | ---: | --- |
-| `freq_expand` | `0` | Word Frequency 默认折叠；`1` 展开，`2` 隐藏 |
-| `phrase_freq_expand` | `0` | Phrase Frequency 默认折叠；`1` 展开 |
+| `freq_expand` | `0` | Word Frequency 初始折叠，`1` 展开，`2` 始终隐藏 |
+| `phrase_freq_expand` | `0` | Phrase Frequency 初始折叠，`1` 展开 |
 | `iweb` | `1` | 显示 iWeb 来源 |
 | `coca` | `1` | 显示 COCA 来源 |
 | `spoken` | `1` | 显示 Spoken 来源 |
@@ -124,6 +122,18 @@ The Little Dict · Refreshed 在保留词典正文与原始词频数据的基础
 
 完整说明见 [`config.ini`](./config.ini)。
 
+## 常见问题
+
+### 为什么查个别词组时，看不到新版卡片和设置按钮？
+
+比如查 `burglar alarm pad` 时，能看到词组和释义，却看不到新版卡片和设置按钮。**如果其他词条都显示正常，就不用重新安装。**
+
+原词库里的个别词条缺少打开新版界面所需的代码，所以欧路会按原来的样式显示。
+
+目前要解决这个问题，需要修改原词库，再重新打包和测试，工作量较大。由于这种情况很少遇到，也不影响查看释义，v0.4.0 暂不修复。
+
+**如果能看到设置按钮，只是没有短语词频卡片**，可以先检查「Phrase Frequency」是否开启。如果原词库没有收录这个短语的词频，即使打开开关也不会显示卡片。
+
 ## 项目文件
 
 ```text
@@ -134,18 +144,21 @@ fy.js         DOM 解析、重组与交互
 p.css         布局、主题与响应式样式
 ```
 
-`TLD.mdx` 和完整发布包体积较大，不作为普通 Git 文件提交。公开分发前还需单独确认词典正文的授权范围。
+`TLD.mdx` 和完整发布包体积较大，不作为普通 Git 文件提交。完整词典包通过 GitHub Releases 分发。
 
 ## 验证状态
 
-- v0.3.0 正式安装包已通过 Android、iPhone 和电脑版欧路实机验收；
-- 本地 Chromium 50 组回归通过，混合缓存和设置浮层专项通过；
-- 覆盖宽度：320、360、375、390、430、720 CSS px；
-- 正式包：不含测试编号，包内资源与已验收源码一致。
+支持 Android、iOS（iPhone）、macOS 和 Windows 版欧路词典。均已**通过 v0.4.0 实机测试。** Chromium 50 组回归测试均通过。
+
+测试覆盖 320、360、375、390、430、720 CSS px 和浅深色模式。词频展开、混合缓存、设置浮层和按钮专项均通过。
 
 ## 路线图
 
-**v0.3.0 · 标签和星级拆分与查词修复（当前版本）**
+**v0.4.0 · 默认展开词频与手机按钮间距**
+
+新增单词与短语共用的「默认展开词频」。手机端拉开设置按钮与折叠箭头的距离，打开设置时用圆形底色标示按钮。浮层底部增加署名与版本号。
+
+**v0.3.0 · 标签和星级拆分与查词修复**
 
 考试标签和柯林斯星级可独立开关，空间不足时星级整组换行，并修复点击词典标题或音标误跳词、查词时词头跳动的问题。
 

@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="1200" height="440" viewBox="0 0 1200 440"
      role="img" aria-labelledby="title desc">
-  <title id="title">The Little Dict Refreshed v0.3.0</title>
-  <desc id="desc">欧路词典的词频与释义。实机截图展示词频卡片，以及独立的考试标签和柯林斯星级开关。</desc>
+  <title id="title">The Little Dict Refreshed v0.4.0</title>
+  <desc id="desc">欧路词典的词频与释义。实机截图展示Windows 词条与 Android 的「默认展开词频」开关。</desc>
   <defs>
-    <clipPath id="frequency-shot"><rect x="584" y="34" width="433" height="310" rx="18"/></clipPath>
-    <clipPath id="settings-shot"><rect x="919" y="160" width="240" height="244" rx="14"/></clipPath>
+    <clipPath id="frequency-shot"><rect x="584" y="34" width="433" height="281" rx="18"/></clipPath>
+    <clipPath id="settings-shot"><rect x="919" y="117" width="240" height="287" rx="14"/></clipPath>
   </defs>
 
   <rect width="1200" height="440" rx="30" fill="#101214"/>
   <path d="M64 347H523" stroke="#394147"/>
   <circle cx="67" cy="56" r="7" fill="#72A9BC"/>
   <text x="86" y="63" fill="#9CA3AA" font-size="18" font-weight="650"
-        font-family="ui-monospace, SFMono-Regular, Menlo, monospace">EUDIC DICTIONARY · v0.3.0</text>
+        font-family="ui-monospace, SFMono-Regular, Menlo, monospace">EUDIC DICTIONARY · v0.4.0</text>
 
   <text x="64" y="146" fill="#F8F5EE" font-size="64" font-weight="760"
         font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">The Little Dict</text>
@@ -22,7 +22,7 @@
   <text x="64" y="265" fill="#E7E2D8" font-size="35" font-weight="650"
         font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">欧路词典的词频与释义</text>
   <text x="64" y="309" fill="#B6BCC1" font-size="24"
-        font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">考试标签和柯林斯星级可独立开关</text>
+        font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">单词和短语词频可默认展开</text>
 
   <g transform="translate(64 375)">
     <rect width="118" height="38" rx="19" fill="#18313B" stroke="#72A9BC"/>
@@ -37,22 +37,22 @@
   </g>
 
   <g id="frequency-card">
-    <rect x="574" y="24" width="453" height="330" rx="25" fill="#070809" stroke="#394147" stroke-width="2"/>
+    <rect x="574" y="24" width="453" height="301" rx="25" fill="#070809" stroke="#394147" stroke-width="2"/>
     <g clip-path="url(#frequency-shot)">
-      <svg x="584" y="34" width="433" height="310" viewBox="1246 458 1234 884">
-        <image width="2622" height="1864" xlink:href="../screenshots/v0.3.0/macos-tough.png"/>
+      <svg x="584" y="34" width="433" height="281" viewBox="792 489 1440 935">
+        <image width="2404" height="1568" xlink:href="../screenshots/v0.4.0/windows-beauty.webp"/>
       </svg>
     </g>
-    <rect x="584" y="34" width="433" height="310" rx="18" fill="none" stroke="#D8D3CA"/>
+    <rect x="584" y="34" width="433" height="281" rx="18" fill="none" stroke="#D8D3CA"/>
   </g>
 
   <g id="settings-panel">
-    <rect x="910" y="152" width="257" height="260" rx="22" fill="#101214" stroke="#394147" stroke-width="2"/>
+    <rect x="910" y="109" width="257" height="303" rx="22" fill="#101214" stroke="#394147" stroke-width="2"/>
     <g clip-path="url(#settings-shot)">
-      <svg x="919" y="160" width="240" height="244" viewBox="252 132 828 842">
-        <image width="1200" height="1080" xlink:href="../screenshots/v0.3.0/settings-dark.jpg"/>
+      <svg x="919" y="117" width="240" height="287" viewBox="278 752 820 982">
+        <image width="1289" height="2753" xlink:href="../screenshots/v0.4.0/android-hamburger.png"/>
       </svg>
     </g>
-    <rect x="919" y="160" width="240" height="244" rx="14" fill="none" stroke="#605951"/>
+    <rect x="919" y="117" width="240" height="287" rx="14" fill="none" stroke="#605951"/>
   </g>
 </svg>
