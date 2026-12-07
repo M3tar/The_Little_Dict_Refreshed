@@ -26,8 +26,8 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 ### Windows · 查词与设置
 
 <p align="center">
-  <a href="./assets/readme/screenshots/v0.4.0/windows-beauty.webp"><img src="./assets/readme/screenshots/v0.4.0/windows-beauty.webp" width="48%" align="top" alt="Windows 欧路中的 beauty 词条，展示三来源词频和释义占比"></a>
-  <a href="./assets/readme/screenshots/v0.4.0/windows-wake.webp"><img src="./assets/readme/screenshots/v0.4.0/windows-wake.webp" width="48%" align="top" alt="Windows 欧路中的 wake 词条，红色箭头指向设置按钮，浮层中已开启默认展开词频"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/windows-beauty.webp"><img src="./assets/readme/previews/windows-beauty.webp" width="48%" align="top" alt="Windows 欧路中的 beauty 词条，展示三来源词频和释义占比"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/windows-wake.webp"><img src="./assets/readme/previews/windows-wake.webp" width="48%" align="top" alt="Windows 欧路中的 wake 词条，红色箭头指向设置按钮，浮层中已开启默认展开词频"></a>
 </p>
 
 左图展示 `beauty` 的三种词频来源。右图的 `wake` 只有 iWeb 和 COCA 数据，因此设置中省略了 Spoken。
@@ -35,15 +35,15 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 ### macOS · 浅色与深色
 
 <p align="center">
-  <a href="./assets/readme/screenshots/v0.4.0/macos-tough.webp"><img src="./assets/readme/screenshots/v0.4.0/macos-tough.webp" width="48%" align="top" alt="macOS 浅色模式下 tough 的多词性词频和设置浮层"></a>
-  <a href="./assets/readme/screenshots/v0.4.0/macos-ambitious-dark.webp"><img src="./assets/readme/screenshots/v0.4.0/macos-ambitious-dark.webp" width="48%" align="top" alt="macOS 深色模式下 ambitious 的设置浮层，已开启默认展开词频"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/macos-tough.webp"><img src="./assets/readme/previews/macos-tough-settings.webp" width="48%" align="top" alt="macOS 浅色模式下 tough 的多词性词频和设置浮层"></a>
+  <a href="./assets/readme/screenshots/v0.4.0/macos-ambitious-dark.webp"><img src="./assets/readme/previews/macos-ambitious-settings.webp" width="48%" align="top" alt="macOS 深色模式下 ambitious 的设置浮层，已开启默认展开词频"></a>
 </p>
 
 红色箭头指向设置按钮。点击词典标题可以单独收起或展开整本词典。
 
 <p align="center">
-  <a href="./assets/readme/screenshots/v0.3.0/macos-tough.png"><img src="./assets/readme/screenshots/v0.3.0/macos-tough.png" width="48%" align="top" alt="macOS 浅色模式下 tough 的三来源词频与多词性数据"></a>
-  <a href="./assets/readme/screenshots/v0.3.0/macos-ambitious-dark.png"><img src="./assets/readme/screenshots/v0.3.0/macos-ambitious-dark.png" width="48%" align="top" alt="macOS 深色模式下 ambitious 的三来源词频卡片"></a>
+  <a href="./assets/readme/screenshots/v0.3.0/macos-tough.png"><img src="./assets/readme/previews/macos-tough.webp" width="48%" align="top" alt="macOS 浅色模式下 tough 的三来源词频与多词性数据"></a>
+  <a href="./assets/readme/screenshots/v0.3.0/macos-ambitious-dark.png"><img src="./assets/readme/previews/macos-ambitious.webp" width="48%" align="top" alt="macOS 深色模式下 ambitious 的三来源词频卡片"></a>
 </p>
 
 <p align="center"><sub>左：tough 多词性词频　·　右：ambitious 深色词频卡片（点击图片查看大图）</sub></p>
@@ -67,7 +67,7 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 
 <p align="center">
   <a href="./assets/readme/screenshots/go-on-light.png"><img src="./assets/readme/screenshots/go-on-light.png" width="48%" align="top" alt="浅色模式下 go on 和 goon 的查询结果"></a>
-  <a href="./assets/readme/screenshots/go-on-dark.png"><img src="./assets/readme/screenshots/go-on-dark.png" width="48%" align="top" alt="深色模式下 go on 和 goon 的查询结果"></a>
+  <a href="./assets/readme/screenshots/go-on-dark.png"><img src="./assets/readme/previews/go-on-dark.webp" width="48%" align="top" alt="深色模式下 go on 和 goon 的查询结果"></a>
 </p>
 
 <p align="center"><sub>左：浅色模式　·　右：深色模式（点击图片查看原尺寸）</sub></p>
