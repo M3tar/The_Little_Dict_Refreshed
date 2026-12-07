@@ -39,6 +39,7 @@ if (!t) {
 					{ key: 'coca', label: 'COCA' },
 					{ key: 'spoken', label: 'Spoken' },
 					{ key: 'phrase', label: 'Phrase Frequency' },
+					{ key: 'expand', label: '默认展开词频' },
 					{ key: 'exam', label: '考试标签' },
 					{ key: 'stars', label: '柯林斯星级' }
 				];
@@ -59,7 +60,7 @@ if (!t) {
 					probe.style.cssText = 'visibility:hidden;pointer-events:none;';
 					document.body.appendChild(probe);
 					var probeStyles = window.getComputedStyle && window.getComputedStyle(probe);
-					var externalStylesReady = probeStyles && probeStyles.left === '-1234px';
+					var externalStylesReady = probeStyles && probeStyles.left === '-1234px' && probeStyles.zIndex === '-1239';
 					var entryStylesReady = probeStyles && probeStyles.top === '-1235px';
 					probe.parentNode.removeChild(probe);
 					if (!entryStylesReady) {
@@ -90,7 +91,8 @@ if (!t) {
 						'.tld-display-settings-root{position:relative!important;display:inline-flex!important;flex:0 0 auto!important;align-self:center!important;align-items:center!important;height:20px!important;height:1lh!important;max-height:34px!important;margin-left:auto!important;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif!important;line-height:inherit!important;vertical-align:middle!important;z-index:1000!important}',
 						'.tld-display-settings-trigger{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:34px!important;height:100%!important;min-width:34px!important;margin:0 4px 0 8px!important;padding:0!important;border:0!important;border-radius:50%!important;-webkit-appearance:none!important;appearance:none!important;background:transparent!important;color:#607d8b!important;box-sizing:border-box!important;touch-action:manipulation!important}',
 						'.tld-display-settings-trigger svg{display:block!important;width:20px!important;height:20px!important;max-width:20px!important;max-height:100%!important;margin:0!important;padding:0!important;background:transparent!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important;pointer-events:none!important}',
-						'.tld-display-settings-root.is-open .tld-display-settings-trigger{background:rgba(79,113,133,.13)!important;color:#3f7084!important}',
+						'.tld-host-heading:not(.tld-mobile-heading) .tld-display-settings-root.is-open .tld-display-settings-trigger{background:rgba(79,113,133,.13)!important}',
+						'.tld-display-settings-root.is-open .tld-display-settings-trigger{color:#3f7084!important}',
 						'.tld-display-settings-dismiss-layer{position:fixed!important;top:0!important;right:0!important;bottom:0!important;left:0!important;display:block!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;z-index:2147482999!important}',
 						'.tld-display-settings-dismiss-layer[hidden]{display:none!important}',
 						'.tld-display-settings-popover{position:fixed!important;right:auto!important;display:block!important;width:264px!important;max-width:calc(100vw - 24px)!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;box-sizing:border-box!important;overflow-x:hidden!important;overflow-y:auto!important;border:1px solid rgba(127,127,127,.34)!important;border-radius:12px!important;background:#fff!important;color:#2f2a26!important;box-shadow:0 10px 28px rgba(0,0,0,.18)!important;text-align:left!important;white-space:normal!important;z-index:2147483000!important}',
@@ -104,10 +106,12 @@ if (!t) {
 						'.tld-setting-row[aria-checked="true"] .tld-setting-switch{background:#5e9e7b!important}',
 						'.tld-setting-row[aria-checked="true"] .tld-setting-switch-knob{transform:translateX(18px)!important}',
 						'.tld-settings-empty{display:block!important;padding:18px 16px 14px!important;color:#756c64!important;font:13px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif!important;text-align:center!important}',
-						'.tld-settings-footer{display:block!important;margin:0 12px!important;padding:10px 4px 11px!important;border-top:1px solid rgba(127,127,127,.22)!important;color:#817971!important;font:11px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif!important;text-align:left!important}',
+						'.tld-settings-credit{white-space:nowrap!important;font-variant-numeric:tabular-nums!important}',
+						'.tld-settings-footer{display:flex!important;justify-content:space-between!important;align-items:baseline!important;flex-wrap:wrap!important;gap:4px!important;margin:0 12px!important;padding:10px 4px 11px!important;border-top:1px solid rgba(127,127,127,.22)!important;color:#817971!important;font:11px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif!important;text-align:left!important}',
 						'.frequency-source.frequency-source-hidden{display:none!important}',
 						'body.tld-dark .tld-display-settings-trigger{color:#9fc3d1!important}',
-						'body.tld-dark .tld-display-settings-root.is-open .tld-display-settings-trigger{background:rgba(143,179,195,.16)!important;color:#b7d6e2!important}',
+						'body.tld-dark .tld-host-heading:not(.tld-mobile-heading) .tld-display-settings-root.is-open .tld-display-settings-trigger{background:rgba(143,179,195,.16)!important}',
+						'body.tld-dark .tld-display-settings-root.is-open .tld-display-settings-trigger{color:#b7d6e2!important}',
 						'body.tld-dark .tld-display-settings-popover{border-color:#5b524b!important;background:#2e2925!important;color:#f0e9e1!important;box-shadow:0 10px 28px rgba(0,0,0,.42)!important}',
 						'body.tld-dark .tld-display-settings-popover:before{border-color:#5b524b!important;background:#2e2925!important}',
 						'body.tld-dark .tld-setting-row{border-bottom-color:rgba(191,191,191,.18)!important}',
@@ -115,6 +119,13 @@ if (!t) {
 						'body.tld-dark .tld-setting-row[aria-checked="true"] .tld-setting-switch{background:#74a98a!important}',
 						'body.tld-dark .tld-setting-switch-knob{background:#f6f1ed!important}',
 						'body.tld-dark .tld-settings-empty,body.tld-dark .tld-settings-footer{color:#b2a79d!important}',
+						'.tld-mobile-heading .tld-display-settings-root{margin-right:10px!important}.tld-mobile-heading .tld-display-settings-trigger{width:32px!important;min-width:32px!important;margin:0!important;height:36px!important}',
+						'.tld-mobile-heading .tld-display-settings-trigger{position:relative!important;z-index:0!important;background:transparent!important;-webkit-tap-highlight-color:transparent!important}',
+						'.tld-mobile-heading .tld-display-settings-trigger:focus-visible{outline:2px solid #4f8ca5!important;outline-offset:2px!important}',
+						'.tld-mobile-heading .tld-display-settings-trigger::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;pointer-events:none;z-index:-1}',
+						'.tld-mobile-heading .tld-display-settings-trigger[aria-expanded="true"]::before,.tld-mobile-heading .tld-display-settings-trigger:active::before{background:rgba(79,113,133,.13)}',
+						'body.tld-dark .tld-mobile-heading .tld-display-settings-trigger[aria-expanded="true"]::before,body.tld-dark .tld-mobile-heading .tld-display-settings-trigger:active::before{background:rgba(143,179,195,.16)}',
+						'.tld-setting-row[aria-checked="mixed"] .tld-setting-switch-knob{transform:translateX(9px)!important}',
 						'@media(max-width:340px){.tld-display-settings-trigger{margin-left:4px!important;margin-right:2px!important}.tld-display-settings-popover{width:252px!important}}'
 					].join('');
 					var style = document.createElement('style');
@@ -166,7 +177,24 @@ if (!t) {
 				}
 				var pendingDisplaySettings = {};
 
+				// Do not persist a shared default until the user explicitly chooses it.
+				function defaultExpanded(phrase) {
+					if (typeof displaySettings.expand === 'boolean') return displaySettings.expand;
+					return configFlag(phrase ? window.phrase_freq_expand : window.freq_expand);
+				}
+
+				function visibleFrequencyCards(phrase) {
+					return phrase ? $('.phrase-frequency-section[aria-hidden="false"]') :
+						$('.coca-srank-section[data-stable-frequency="true"][aria-hidden="false"]');
+				}
+
 				function getDisplaySetting(key) {
+					if (key === 'expand') {
+						var word = visibleFrequencyCards(false).length;
+						var phrase = visibleFrequencyCards(true).length;
+						if (word && phrase) return defaultExpanded(false) && defaultExpanded(true);
+						return defaultExpanded(Boolean(phrase));
+					}
 					return Boolean(displaySettings[key]);
 				}
 
@@ -494,7 +522,7 @@ if (!t) {
 						var header = document.createElement('div');
 						var title = document.createElement('span');
 						var body = document.createElement('div');
-						var phraseDefaultClass = window.phrase_freq_expand ? 'expanded' : 'collapsed';
+						var phraseDefaultClass = defaultExpanded(true) ? 'expanded' : 'collapsed';
 
 						section.className = 'phrase-frequency-section ' + phraseDefaultClass;
 						header.className = 'phrase-frequency-header';
@@ -673,10 +701,14 @@ if (!t) {
 						return;
 					}
 
+					// Preserve a manual choice during a late rebuild only for an already visible card.
+					var $previous = $oldSections.first();
+					var expanded = $previous.attr('aria-hidden') === 'false' ?
+						$previous.hasClass('expanded') : defaultExpanded(false);
 					var $detachedSources = $rawSources.detach();
 					$oldSections.remove();
 					var section = document.createElement('section');
-					section.className = 'coca-srank-section ' + (window.freq_expand ? 'expanded' : 'collapsed');
+					section.className = 'coca-srank-section ' + (expanded ? 'expanded' : 'collapsed');
 					section.setAttribute('data-stable-frequency', 'true');
 					var header = document.createElement('div');
 					header.className = 'coca-srank-header';
@@ -864,6 +896,7 @@ if (!t) {
 						coca: $('.frequency-source[data-source-key="coca"][data-source-available="true"]').length > 0,
 						spoken: $('.frequency-source[data-source-key="spoken"][data-source-available="true"]').length > 0,
 						phrase: $('.phrase-frequency-section[data-setting-available="true"]').length > 0,
+						expand: Boolean(visibleFrequencyCards(false).length || visibleFrequencyCards(true).length),
 						exam: hasExamLabels($examRows.children('.label')),
 						stars: hasCollinsStars($examRows.children('.tld-star-group'))
 					};
@@ -937,7 +970,9 @@ if (!t) {
 					var $root = $('.tld-display-settings-root').first();
 					if (!$root.length) return;
 					var availability = getDisplayAvailability();
-					var signatureParts = [displayStorageAvailable ? 'stored' : 'session'];
+					var mixed = defaultExpanded(false) !== defaultExpanded(true) &&
+						visibleFrequencyCards(false).length && visibleFrequencyCards(true).length;
+					var signatureParts = [displayStorageAvailable ? 'stored' : 'session', mixed ? 'mixed' : 'uniform'];
 					for (var i = 0; i < DISPLAY_SETTING_DEFINITIONS.length; i++) {
 						var definition = DISPLAY_SETTING_DEFINITIONS[i];
 						signatureParts.push(definition.key + ':' + (availability[definition.key] ? '1' : '0') + ':' + (getDisplaySetting(definition.key) ? '1' : '0'));
@@ -958,7 +993,10 @@ if (!t) {
 						var $row = $('<button type="button" class="tld-setting-row" role="switch"></button>');
 						$row.attr('data-setting-key', item.key);
 						$row.attr('aria-checked', enabled ? 'true' : 'false');
-						$row.attr('aria-label', item.label + (enabled ? '，已显示' : '，已隐藏'));
+						$row.attr('aria-label', item.key === 'expand' ? item.label : item.label + (enabled ? '，已显示' : '，已隐藏'));
+						if (item.key === 'expand' && mixed) {
+							$row.attr({ role: 'checkbox', 'aria-checked': 'mixed', 'aria-label': '默认展开词频，单词和短语设置不同' });
+						}
 						$row.append($('<span class="tld-setting-label"></span>').text(item.label));
 						$row.append('<span class="tld-setting-switch" aria-hidden="true"><span class="tld-setting-switch-knob"></span></span>');
 						$popover.append($row);
@@ -968,10 +1006,35 @@ if (!t) {
 						$popover.append('<div class="tld-settings-empty">当前词条暂无可配置内容</div>');
 					}
 
-					var footerText = displayStorageAvailable ? '自动保存 · 后续查询生效' : '本次会话生效';
-					$popover.append($('<div class="tld-settings-footer"></div>').text(footerText));
+					var footerText = displayStorageAvailable ? '即时生效，自动保存' : '本次会话生效';
+					$popover.append($('<div class="tld-settings-footer"></div>')
+						.append($('<span class="tld-settings-status"></span>').text(footerText))
+						.append($('<span class="tld-settings-credit"></span>').text('M3tar　v0.4.0')));
 					$root.attr('data-settings-signature', signature);
 					if ($root.hasClass('is-open')) positionDisplaySettingsPopover();
+				}
+
+				function applyExpansionChoice(key, enabled) {
+					var shared = key === 'expand';
+					var wordSource = key === 'iweb' || key === 'coca' || key === 'spoken';
+					if (!shared && (!enabled || (!wordSource && key !== 'phrase'))) return;
+
+					function update($cards, prefix) {
+						$cards.each(function () {
+							var $card = $(this);
+							if ($card.hasClass('expanded') === enabled) return;
+							$card.toggleClass('expanded', enabled).toggleClass('collapsed', !enabled);
+							bindCollapsibleSection($card, prefix + '-header', prefix + '-body');
+						});
+					}
+
+					// Temporary feedback belongs only to entries with the newly enabled source.
+					if (shared || wordSource) {
+						var $words = visibleFrequencyCards(false);
+						if (!shared) $words = $words.has('.frequency-source[data-source-key="' + key + '"]');
+						update($words, '.coca-srank');
+					}
+					if (shared || key === 'phrase') update(visibleFrequencyCards(true), '.phrase-frequency');
 				}
 
 				function setDisplaySetting(key, enabled) {
@@ -983,9 +1046,12 @@ if (!t) {
 						}
 					}
 					if (!known) return false;
-					displaySettings[key] = Boolean(enabled);
+					enabled = Boolean(enabled);
+					var changed = displaySettings[key] !== enabled;
+					displaySettings[key] = enabled;
 					persistDisplaySettings(key);
 					applyDisplaySettings(document);
+					if (changed) applyExpansionChoice(key, enabled);
 					return true;
 				}
 
@@ -1013,6 +1079,7 @@ if (!t) {
 
 					$title.addClass('tld-host-heading');
 					if (!$desktopLink.length) {
+						$title.addClass('tld-mobile-heading');
 						$title.empty().append($('<span class="tld-host-heading-label"></span>').text(labelText));
 						return;
 					}
