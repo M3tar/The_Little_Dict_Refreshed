@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="The Little Dict · Refreshed v0.4.0，Windows 版欧路的 beauty 词条和 Android 版的默认展开词频设置">
+  <img src="./assets/readme/hero.png" width="100%" alt="The Little Dict · Refreshed，Windows 版欧路的 beauty 词条和 Android 版的默认展开词频设置">
 </p>
 
 <p align="center">
-  <strong>v0.4.0 · The Little Dict · Refreshed</strong><br>
+  <strong>v0.4.1 · The Little Dict · Refreshed</strong><br>
   适用于 Android、iOS（iPhone）、macOS 和 Windows 版欧路词典
 </p>
 
 The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文释义分区显示，保留原词典的释义和词频数据。
 
 <p align="center">
-  <a href="https://github.com/M3tar/The_Little_Dict_Refreshed/releases/download/v0.4.0/TLD_Refreshed_v0.4.0.zip"><strong>下载 v0.4.0 完整词典包</strong></a> · <a href="#安装">安装说明</a>
+  <a href="https://github.com/M3tar/The_Little_Dict_Refreshed/releases/download/v0.4.1/TLD_Refreshed_v0.4.1.zip"><strong>下载 v0.4.1 完整词典包</strong></a> · <a href="#安装">安装说明</a>
 </p>
 
 ## 实机效果
@@ -74,10 +74,10 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 
 ## 安装
 
-1. **下载完整词典包**。在 [v0.4.0 发布页](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/tag/v0.4.0) 的 Assets 中选择 `TLD_Refreshed_v0.4.0.zip`（约 181 MB）。GitHub 自动生成的 `Source code (zip)` 不含词典正文，无法直接安装。
+1. **下载完整词典包**。在 [v0.4.1 发布页](https://github.com/M3tar/The_Little_Dict_Refreshed/releases/tag/v0.4.1) 的 Assets 中选择 `TLD_Refreshed_v0.4.1.zip`（约 181 MB）。GitHub 自动生成的 `Source code (zip)` 不含词典正文，无法直接安装。
 2. **完整解压**。确认 `TLD.mdx`、`TLD.png`、`config.ini`、`fy.js` 和 `p.css` 五个文件在同一文件夹中。升级时请使用新版的整套文件。
 3. **导入欧路词典**。按[欧路扩充词库说明](https://docs.eudic.net/1/shi-yong-zhi-yin/tian-jia-kuo-chong-ci-ku)操作。如果使用「外部引用词库路径」，请选择上一步的文件夹。
-4. **确认版本**。清理欧路词典缓存，重新打开应用，查询 `beauty`。点击「The Little Dict · Refreshed」右侧的三滑杆按钮，查看设置面板右下角是否显示 `M3tar　v0.4.0`。
+4. **确认版本**。清理欧路词典缓存，重新打开应用，查询 `beauty`。点击「The Little Dict · Refreshed」右侧的三滑杆按钮，查看设置面板右下角是否显示 `M3tar　v0.4.1`。
 
 ## 词条与词频
 
@@ -123,7 +123,7 @@ The Little Dict · Refreshed 将单词和短语的词频、释义占比与中文
 
 原词库里的个别词条缺少打开新版界面所需的代码，所以欧路会按原来的样式显示。
 
-目前要解决这个问题，需要修改原词库，再重新打包和测试，工作量较大。由于这种情况很少遇到，也不影响查看释义，v0.4.0 暂不修复。
+这个问题是在 v0.4.0 中发现的。修复需要修改原词库，重新打包并测试，工作量较大。考虑到这种情况很少见，也不影响查看释义，我们决定暂不修复。
 
 **如果能看到设置按钮，只是没有短语词频卡片**，可以先检查「Phrase Frequency」是否开启。如果原词库没有收录这个短语的词频，即使打开开关也不会显示卡片。
 
@@ -141,11 +141,15 @@ p.css         布局、主题与响应式样式
 
 ## 验证状态
 
-Android、iOS（iPhone）、macOS 和 Windows 版欧路词典均已**通过 v0.4.0 实机测试**。Chromium 50 组回归测试均通过。
+Android、iOS（iPhone）、macOS 和 Windows 版欧路词典均已**通过 v0.4.1 实机测试**。Chromium 的 50 组常规回归测试和 24 组多词典样式隔离与词头稳定性测试均通过。
 
 测试覆盖 320、360、375、390、430、720 CSS px 和浅深色模式。词频展开、混合缓存、设置浮层和按钮专项均通过。
 
 ## 路线图
+
+**v0.4.1 · 修复同页其他词典的字体显示问题**
+
+修复了在欧路中展开 The Little Dict 后，其他词典的字号可能变小、行距可能改变的问题。保留原有词条排版和防止词头跳动的处理，词典正文和词频数据均未改动。
 
 **v0.4.0 · 默认展开词频与手机端设置优化**
 
