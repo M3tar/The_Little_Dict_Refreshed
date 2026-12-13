@@ -67,15 +67,15 @@ if (!t) {
 						// Match the entry's heading geometry while the stylesheet is still arriving.
 						var entryStyle = document.createElement('style');
 						entryStyle.textContent = [
-							'body{--tld-font-sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","PingFang SC","Hiragino Sans GB",sans-serif;font-size:13px!important;line-height:1.4em!important;font-family:var(--tld-font-sans)!important}',
+							'.dict-section-all{--tld-font-sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","PingFang SC","Hiragino Sans GB",sans-serif;font-size:13px!important;line-height:1.4em!important;font-family:var(--tld-font-sans)!important}',
 							'.dict-section-all{border:1px solid transparent}',
 							'.dict-section-top{padding:8px 12px;border-bottom:1px solid transparent}',
-							'.hwrap{padding:9px 13px 0}',
 							'.dict-section-top>.hwrap{padding:0}',
+							'.dict-section-top>.hwrap>hr{display:none}',
 							'.dict-section-top>.hwrap h2{font-family:var(--tld-font-sans);font-size:25px;margin:4px 0 6.5px;display:inline-block}',
-							'.hwrap .git{display:inline-block;margin-left:6px}',
-							'.git .frm{margin-left:10px}',
-							'.hwrap .git .ipa.tld-ipa-display::before{content:attr(aria-label)}'
+							'.dict-section-top .hwrap .git{display:inline-block;margin-left:6px}',
+							'.dict-section-top .hwrap .git .frm{margin-left:10px}',
+							'.dict-section-top .hwrap .git .ipa.tld-ipa-display::before{content:attr(aria-label)}'
 						].join('');
 						var styleParent = document.head || document.documentElement;
 						styleParent.insertBefore(entryStyle, styleParent.firstChild);
@@ -244,7 +244,7 @@ if (!t) {
 				$(".gdc").hide();
 			}
 			if (!window.header) {
-				$(".hwrap").hide();
+				$(".hwrap").filter(isTldHeading).hide();
 			}
 			if (!window.pronuk) {
 				$(".pf .Sizeclunkn,.pf .Sizecluk,.pf .Sizeouk,.pf .Sizecuk,.pf .brefile").hide();
@@ -364,11 +364,21 @@ if (!t) {
 				syncState();
 			}
 
+			function isTldHeading() {
+				// 部分短语只有 h2 和 hr，不能只靠音标识别，也不能接管其他词典的同名容器。
+				var $heading = $(this);
+				return $heading.children('h2').length > 0 && (
+					$heading.children('.git, .onm, hr').length > 0 ||
+					$heading.prev('link[href*="p.css"]').length > 0 ||
+					$heading.next('.pf, .word-frequency, .gdc, .epfd, .coca, .srank').length > 0
+				);
+			}
+
 			// 将每个词条分区包裹，统一控制标题区与内容区样式。
 			function wrapDictSections(root) {
 				// 收集所有包含 .hwrap 的容器，每个容器单独处理（兼容多 .mdict 结构）
 				var processedContainers = [];
-				findInScope(root, '.hwrap').each(function () {
+				findInScope(root, '.hwrap').filter(isTldHeading).each(function () {
 					// 已经包裹过的 .hwrap 不再处理，避免重复嵌套
 					if ($(this).closest('.dict-section-all').length > 0) return;
 
@@ -1009,7 +1019,7 @@ if (!t) {
 					var footerText = displayStorageAvailable ? '即时生效，自动保存' : '本次会话生效';
 					$popover.append($('<div class="tld-settings-footer"></div>')
 						.append($('<span class="tld-settings-status"></span>').text(footerText))
-						.append($('<span class="tld-settings-credit"></span>').text('M3tar　v0.4.0')));
+						.append($('<span class="tld-settings-credit"></span>').text('M3tar　v0.4.1')));
 					$root.attr('data-settings-signature', signature);
 					if ($root.hasClass('is-open')) positionDisplaySettingsPopover();
 				}
@@ -1211,7 +1221,7 @@ if (!t) {
 				}
 
 			function renderIpaText(root) {
-				findInScope(root, '.hwrap .git .ipa').each(function () {
+				findInScope(root, '.dict-section-top .hwrap .git .ipa').each(function () {
 					if (this.children.length || !$.trim(this.textContent)) return;
 					// Coordinate-based lookup can still read a text node with user-select disabled.
 					this.setAttribute('aria-label', this.textContent);
